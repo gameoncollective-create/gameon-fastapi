@@ -164,6 +164,42 @@ division_one_zone_b = load_csv('data/division_one_zone_b.csv')
 # Load players
 players = load_csv('data/players.csv')
 
+# Goals and assists logged in data/match_events.csv from this date onward are
+# added on top of the totals typed into data/players.csv, so match stats
+# update player pages automatically. (Older matches are already inside the
+# totals in players.csv.) Appearances are still edited by hand.
+EVENTS_START_DATE = '2026-11-07'
+
+def apply_match_events(player_list):
+    events = load_csv('data/match_events.csv')
+    by_id = {}
+    for p in player_list:
+        try:
+            by_id[int(p['id'])] = p
+        except (TypeError, ValueError):
+            continue
+    counted = 0
+    for e in events:
+        if (e.get('date') or '') < EVENTS_START_DATE:
+            continue
+        try:
+            player = by_id.get(int(e.get('player_id')))
+        except (TypeError, ValueError):
+            continue
+        if not player:
+            continue
+        kind = (e.get('event_type') or '').strip().lower()
+        if kind == 'goal':
+            player['goals'] += 1
+            counted += 1
+        elif kind == 'assist':
+            player['assists'] += 1
+            counted += 1
+    print(f"✅ Added {counted} goals/assists from match_events.csv")
+
+apply_match_events(players)
+
+
 def compute_featured_players(n=4):
     """Pick the top N players to feature as 'Players to Watch', ranked by
     goals then assists. This replaces the old hand-maintained
