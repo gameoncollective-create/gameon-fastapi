@@ -1,0 +1,31 @@
+matchweek,date,time_eat,home_team,away_team,venue
+10,2026-12-05,14:00,Bungoma Queens Fc,Kayole Starlets,Mumias Sports Complex Stadium
+10,2026-12-06,13:00,Zetech Sparks,Kibera Soccer Women FC,Dandora Stadium
+10,2026-12-06,14:00,Vihiga Queens,Shabana Starlets,Mumias Sports Complex
+10,2026-12-06,22:00,Mathare United Women,Gideon Starlets,Dandora Stadium
+10,2026-12-07,12:00,Ulinzi Starlets,Trinity Starlets,Dandora Stadium
+10,2026-12-08,15:00,Police Bullets,Elim White Ladies,Police Sacco Grounds
+11,2026-12-12,13:30,Kayole Starlets,Zetech Sparks,Dandora Stadium
+11,2026-12-12,13:30,Trinity Starlets,Vihiga Queens,Afraha Stadium
+11,2026-12-12,15:30,Mathare United Women,Ulinzi Starlets,Dandora Stadium
+11,2026-12-12,15:30,Shabana Starlets,Kibera Soccer Women FC,Afraha Stadium
+11,2026-12-13,14:00,Elim White Ladies,Bungoma Queens Fc,Ndura Sports Complex
+11,2026-12-13,14:00,Gideon Starlets,Police Bullets,"Raila Odinga Stadium, Homabay"
+12,2027-01-16,12:00,Bungoma Queens Fc,Police Bullets,
+12,2027-01-16,12:00,Kibera Soccer Women FC,Trinity Starlets,
+12,2027-01-16,12:00,Shabana Starlets,Kayole Starlets,
+12,2027-01-16,12:00,Ulinzi Starlets,Gideon Starlets,
+12,2027-01-16,12:00,Vihiga Queens,Mathare United Women,
+12,2027-01-16,12:00,Zetech Sparks,Elim White Ladies,
+13,2027-01-23,12:00,Elim White Ladies,Shabana Starlets,
+13,2027-01-23,12:00,Gideon Starlets,Bungoma Queens Fc,
+13,2027-01-23,12:00,Mathare United Women,Kibera Soccer Women FC,
+13,2027-01-23,12:00,Police Bullets,Zetech Sparks,
+13,2027-01-23,12:00,Trinity Starlets,Kayole Starlets,
+13,2027-01-23,12:00,Ulinzi Starlets,Vihiga Queens,
+14,2027-01-30,12:00,Kayole Starlets,Mathare United Women,
+14,2027-01-30,12:00,Kibera Soccer Women FC,Ulinzi Starlets,
+14,2027-01-30,12:00,Shabana Starlets,Police Bullets,
+14,2027-01-30,12:00,Trinity Starlets,Elim White Ladies,
+14,2027-01-30,12:00,Vihiga Queens,Gideon Starlets,
+14,2027-01-30,12:00,Zetech Sparks,Bungoma Queens Fc,
