@@ -1,13 +1,14 @@
+
 position,team,played,won,drawn,lost,gf,ga,gd,points
-1,Ulinzi Starlets,11,10,0,1,27,4,24,30
-2,Police Bullets,9,8,0,1,24,2,24,28
-3,Kibera Soccer Women FC,10,7,0,3,17,12,5,22
-4,Zetech Sparks,10,5,2,3,25,15,10,17
-5,Mathare United Women,10,5,2,3,16,11,5,17
-6,Shabana Starlets,9,2,5,2,10,9,1,11
-7,Kayole Starlets,9,3,2,4,8,16,-8,11
-8,Gideon Starlets,10,2,4,4,8,11,-3,10
-9,Trinity Starlets,9,2,3,4,9,9,0,9
-10,Elim White Ladies,9,0,3,6,7,23,-16,3
-11,Bungoma Queens Fc,9,0,3,6,5,23,-18,3
-12,Vihiga Queens,9,0,2,7,6,27,-21,2
+1,Ulinzi Starlets,11,10,0,1,,,24,30
+2,Police Bullets,11,9,1,1,,,24,28
+3,Kibera Soccer Women FC,11,7,1,3,,,5,22
+4,Zetech Sparks,11,6,2,3,,,11,20
+5,Mathare United Women,11,6,2,3,,,7,20
+6,Shabana Starlets,11,3,6,2,,,3,15
+7,Trinity Starlets,11,3,3,5,,,-2,12
+8,Gideon Starlets,11,2,5,4,,,-3,11
+9,Kayole Starlets,11,3,2,6,,,-10,11
+10,Bungoma Queens Fc,11,2,3,6,,,-14,9
+11,Vihiga Queens,11,0,2,9,,,-24,2
+12,Elim White Ladies,11,0,3,8,,,-23,0
